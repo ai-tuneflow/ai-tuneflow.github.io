@@ -61,9 +61,6 @@ h1 {
     transition: transform 0.3s ease;
 }
 
-.content-card:hover {
-    transform: translateY(-5px);
-}
 
 .nav-links {
     display: flex;
@@ -154,4 +151,22 @@ footer {
     .content-card { padding: 1.5rem; }
     .nav-links { gap: 1rem; }
     .btn { width: 100%; }
+}
+
+header nav { margin-bottom: 1.5rem; }
+a { color: #9ecbff; text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.policy-content section:first-child h2 { margin-top: 0; }
+.policy-content .btn { background: #245bdb; text-align: center; }
+@media (max-width: 640px) {
+    .container { padding: 2rem 1rem; }
+    header { margin-bottom: 2rem; }
+    .subtitle { font-size: 1rem; }
+    .policy-content h2 { font-size: 1.4rem; line-height: 1.25; }
+    .nav-links { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+    header { animation: none; }
+    .btn { transition: none; }
+    .btn-primary:hover { transform: none; }
 }

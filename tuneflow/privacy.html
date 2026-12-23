@@ -1,131 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Mora</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy · Mora</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
     <div class="container">
         <header>
-            <a href="index.html"
-                style="text-decoration: none; color: var(--text-secondary); margin-bottom: 2rem; display: inline-block;">←
-                Back to Home</a>
+            <nav aria-label="Mora"><a href="index.html">Mora</a> · <a href="terms.html">Terms of Use</a></nav>
             <h1>Privacy Policy</h1>
-            <p class="subtitle">Last Updated: December 22, 2026</p>
+            <p class="subtitle">Mora 26.12.1 for iPhone and iPad<br><time datetime="2026-12-23">December 23, 2026</time></p>
         </header>
-
         <main class="content-card policy-content">
+            <p>Gucha, an independent developer, operates Mora. You can use the app without a Mora account.
+                Your library stays on your device. Online features send requests to other services, and the
+                App Store version uses Google Analytics for Firebase. This policy explains what each service receives.</p>
+
             <section>
-                <h2>🔒 Our Privacy Commitment</h2>
-                <p>Mora ("we", "us", or "our") is a music player for iOS, developed and operated by Gucha, an
-                    independent developer. We designed Mora so that your music library lives on <strong>your</strong>
-                    device. We do not run user accounts, we do not sell data, and we do not track you across other
-                    apps or websites. This Privacy Policy explains what little information exists and how it is
-                    handled when you use Mora.</p>
+                <h2>Search and recent queries</h2>
+                <p>Choose <strong>Local</strong> before searching to match titles and artists on your device.
+                    Mora does not submit that query to the online catalog. In <strong>All</strong> or
+                    <strong>Online</strong>, Mora sends your submitted query to YouTube Music. Switching to either
+                    of these filters with a query in the field also starts an online search.</p>
+                <p>Mora saves up to 20 recent searches on your device, including local searches. To remove
+                    them, empty the search field and tap <strong>Clear</strong> beside recent searches. Clearing
+                    the list does not retract requests already sent to a provider.</p>
             </section>
 
             <section>
-                <h2>1. What Mora Is</h2>
-                <p>Mora lets you import your own audio files, organize them into playlists and favorites, and
-                    discover and play publicly available music from a public catalog through embedded players. Mora
-                    requires no account and no sign-in.</p>
+                <h2>Files and library</h2>
+                <p>Mora stores imported media, track names and edits, liked songs, playlist entries and source
+                    links, play history, queue and playback position, cached lyrics, and preferences on your
+                    device. System pickers let you select files, videos for audio import, or images for
+                    covers and wallpapers. Mora processes selected media on the device. Gucha does not host a
+                    copy of your library or provide a cloud backup. Device backups may include app data
+                    depending on your system settings.</p>
+                <p><strong>Wi-Fi transfer.</strong> The computer import screen starts a temporary HTTP upload
+                    service on your device. A computer on the local network sends the file name and file
+                    contents directly to your device. This connection uses unencrypted HTTP. Use a trusted
+                    private network, keep the displayed address private and leave the transfer screen to stop
+                    accepting uploads. You can turn off Local Network access in system Settings.</p>
             </section>
 
             <section>
-                <h2>2. Information Stored on Your Device</h2>
-                <p>Everything you create or import in Mora is stored locally on your device and is never uploaded to
-                    us. This includes:</p>
+                <h2>Online services</h2>
+                <p>When a request reaches a service or an image host, it can receive your IP address, request
+                    time, the resource requested, and app, browser or device information. A web player may use
+                    cookies, local storage and similar technologies. Loading an embed can send information even
+                    before playback starts.</p>
                 <ul>
-                    <li><strong>Your Library:</strong> imported audio files, playlists, favorites, and play history.</li>
-                    <li><strong>Playback State:</strong> the current queue, playback position, and bookmarks.</li>
-                    <li><strong>Caches:</strong> streamed segments and downloaded lyrics, kept to make playback fast and
-                        available for a short while.</li>
-                    <li><strong>Preferences:</strong> appearance, language, equalizer settings, and sleep timer
-                        choices.</li>
+                    <li><strong>YouTube and YouTube Music.</strong> Mora uses YouTube API Services, including
+                        the embedded YouTube player. Searches, artist lookups, opening an album or playlist,
+                        loading artwork and playing a video can send search terms, artist names, playlist or
+                        video IDs and playback interactions to Google. See the
+                        <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+                        <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</li>
+                    <li><strong>Playlist links.</strong> Mora requests the playlist identified by a supported
+                        public link from YouTube or Spotify. It can send track references to Spotify for artwork.
+                        For an imported Spotify entry, Mora can search YouTube Music using the title and artist
+                        to find a playable match. See the
+                        <a href="https://www.spotify.com/legal/privacy-policy/">Spotify Privacy Policy</a>.</li>
+                    <li><strong>Lyrics.</strong> When the player loads a track with a video ID, Mora may send
+                        the song title and artist to <a href="https://lrclib.net/">LRCLIB</a> to find lyrics.
+                        This can happen before you open the lyrics view. Mora caches successful matches locally.</li>
                 </ul>
-                <p>Uninstalling Mora removes this data from your device.</p>
+                <p>Mora does not ask you to connect a Google or Spotify account. You can review connected
+                    services in your <a href="https://security.google.com/settings/security/permissions">Google
+                    Account permissions</a>. Each provider manages the information it receives under its own policies.</p>
             </section>
 
             <section>
-                <h2>3. Analytics (Release Builds)</h2>
-                <p>Release builds of Mora use Firebase Analytics to understand overall app health: feature usage,
-                    session counts, device model, operating system version, and crash information. This data is
-                    aggregated and is not used to build advertising profiles. Debug/development builds have analytics
-                    collection disabled.</p>
+                <h2>App analytics</h2>
+                <p>The App Store version enables Google Analytics for Firebase at launch to measure use and
+                    retention. Google may process app instance or installation identifiers, device model,
+                    operating system, app version, language, approximate location derived from IP address,
+                    screen views, session activity and engagement. We use the resulting reports to understand
+                    how people use Mora. The app uses the Analytics SDK without advertising ID support and
+                    disables default ad personalization signals. Gucha does not sell your personal information.</p>
+                <p>There is no in-app analytics switch in this version. Google stores analytics data according to
+                    the property's retention settings. Aggregated reports can remain available longer.
+                    See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>
+                    and <a href="https://support.google.com/analytics/answer/7667196">Analytics data retention</a>.</p>
             </section>
 
             <section>
-                <h2>4. Third-Party Content &amp; Services</h2>
-                <p>To play publicly available music, Mora acts as a player and browser for content hosted by
-                    third-party services:</p>
-                <ul>
-                    <li><strong>Public Catalog &amp; Embedded Players:</strong> when you play an online song, Mora loads
-                        a publicly available embed page from the hosting platform. That platform receives your request
-                        (including your IP address and standard technical data) and may apply its own terms, cookies,
-                        and measurement.</li>
-                    <li><strong>Artwork:</strong> cover images and thumbnails are loaded directly from public content
-                        delivery networks.</li>
-                    <li><strong>Playlist Import:</strong> when you import a public playlist by link, Mora reads the
-                        public page you asked for and looks up matching publicly available videos when you play its
-                        songs.</li>
-                </ul>
-                <p>We are not affiliated with these platforms, and their handling of data is governed by their own
-                    privacy policies.</p>
+                <h2>Support and privacy requests</h2>
+                <p>Feedback opens an editable email draft addressed to
+                    <a href="mailto:aimusicmaker@163.com">aimusicmaker@163.com</a>. It includes the app version
+                    and build, system version, device model and locale. You can remove those details or cancel.
+                    If you send the email, we receive your address, message and anything you attach. We use
+                    this correspondence to handle your request and keep it as needed for that purpose and
+                    applicable legal obligations.</p>
+                <p>You can edit or remove local tracks, playlists and favorites in Mora. Deleting the app
+                    removes its local data from that device. It does not delete separate backups, emails or
+                    data already sent to providers.</p>
+                <p>For access, correction, deletion, objections or withdrawal of consent where applicable,
+                    email Gucha at <a href="mailto:gucha1228@gmail.com">gucha1228@gmail.com</a>. Tell us
+                    which feature and data your request concerns. We may need more information to verify
+                    a request. Some analytics records may be difficult to associate with you because Mora
+                    has no user accounts.</p>
             </section>
 
             <section>
-                <h2>5. Wi-Fi Transfer</h2>
-                <p>Mora can receive files from your computer over your local Wi-Fi network. Transfers stay inside
-                your local network: files are copied directly into Mora's storage on your device and are never sent
-                to us.</p>
-            </section>
-
-            <section>
-                <h2>6. Information We Do Not Collect</h2>
-                <p>We do not collect or use: your name, email address, contacts, precise location, advertising
-                    identifiers for advertising purposes, or any information about other apps on your device. Mora
-                    contains no advertising SDKs and offers no download of streamed catalog content.</p>
-            </section>
-
-            <section>
-                <h2>7. Data Retention</h2>
-                <p>Your library data remains on your device until you delete it (in Mora, or by uninstalling).
-                    Firebase Analytics data is retained per Google's standard retention practices.</p>
-            </section>
-
-            <section>
-                <h2>8. Children's Privacy</h2>
-                <p>Mora is a general-audience application and does not knowingly collect personal information from
-                    children. Because Mora stores no personal data, there is nothing for us to leak or misuse.</p>
-            </section>
-
-            <section>
-                <h2>9. Your Rights and Choices</h2>
-                <p>You can review, edit, and delete all of your Mora data directly in the app or by uninstalling it.
-                    If you have a question or request about your data — including access, correction, or deletion of
-                    anything we may hold — write to us at the address below and we will respond promptly.</p>
-            </section>
-
-            <section>
-                <h2>10. Changes to This Policy</h2>
-                <p>If this policy changes, we will update the "Last Updated" date above and publish the new version
-                    at this address.</p>
-            </section>
-
-            <section>
-                <h2>📮 Contact</h2>
-                <p>Mora is developed and operated by Gucha (individual developer).<br>
-                    Questions about this policy: <strong>gucha1228@gmail.com</strong></p>
+                <h2>Children and policy updates</h2>
+                <p>Mora is intended for a general audience. If you believe a child provided personal
+                    information without required permission, contact us so we can investigate and address it.
+                    We will post changes on this page and update the date above.</p>
             </section>
         </main>
     </div>
 </body>
-
 </html>
